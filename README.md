@@ -1,5 +1,5 @@
 # Applied AI Solutions for Business and Technology<br>
-## Loknath Venkateshwara Kasireddy<br>
+## Loknath Venkateshwara Deepak Reddy Kasireddy<br>
 
 ## Reflection<br>
 Across these modules, I practiced the machine-learning workflow from exploring and preparing data to training, tuning, evaluating, and explaining models. The projects covered regression, classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing. I developed skills in Python, scikit-learn, TensorFlow/Keras, data visualization, model evaluation, and communicating results. These exercises prepare me for real-world machine-learning work by giving me practice choosing evaluation measures, comparing model approaches, interpreting results, and iterating when performance or code needs improvement.<br>
