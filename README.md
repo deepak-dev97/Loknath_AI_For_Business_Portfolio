@@ -27,4 +27,4 @@ I used generative AI tools, including ChatGPT and Gemini, as learning support to
 - [Open in Google Colab](https://colab.research.google.com/github/deepak-dev97/Deepak_AI_For_Business_Portfolio/blob/main/notebooks/Project_07_Chapter_16_Natural_Language_Processing.ipynb)
 
 ## Google Drive portfolio folder<br>
-[Open the AI_For_Business folder](https://drive.google.com/drive/folders/1u0mRj9RGF4HTk8bv6hN8OfUcs3uzgJLf?usp=drive_link)<br>
+[Open the AI_For_Business folder](https://drive.google.com/drive/folders/1VZvu9WpDj4fKZzYn50CHaqnFBjp62hPa?usp=drive_link)<br>
